@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Resources | Mane Agro Soldier Foundation</title>
+  <meta name="description" content="Practical guides, field stories, and tips on AI crop diagnostics, IoT soil sensors, and water-smart farming." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c4-4 8-7.5 8-13a8 8 0 1 0-16 0c0 5.5 4 9 8 13z" />
+            <circle cx="12" cy="9" r="2.5" />
+          </svg>
+        </div>
+        <span>Mane Agro Soldier Foundation<small>AI &amp; IoT Smart Agriculture NGO</small></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Programs</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search website">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+        <a href="contact.html#support" class="btn btn-accent header-cta">Donate / Join Us</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Smart Farming Blog &amp; Resources</h1>
+        <p>Field-tested guides on IoT sensors, AI pest detection, and sustainable water management for Indian farmers.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="blog-filters">
+          <button class="filter-btn active" data-filter="all">All Topics</button>
+          <button class="filter-btn" data-filter="iot">IoT Sensors</button>
+          <button class="filter-btn" data-filter="ai">AI Diagnostics</button>
+          <button class="filter-btn" data-filter="water">Water &amp; Solar</button>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card" data-category="iot">
+            <div class="blog-thumb">IoT Field Guide · 5 min read</div>
+            <div class="blog-body">
+              <div class="blog-meta">IoT SENSORS · DEC 2026</div>
+              <h3>How Soil Moisture Sensors Prevent Over-Irrigation in Onion Crops</h3>
+              <p>Learn how a simple root-zone moisture sensor saves electricity, prevents root rot, and improves bulb size.</p>
+              <div class="blog-extra">
+                Over-watering washes away nitrogen and invites fungal rot. By placing one capacitive probe at 15 cm depth, farmers irrigate only when moisture drops below 35%, saving up to 40% water per cycle.
+              </div>
+              <button class="read-more-btn">Read full guide →</button>
+            </div>
+          </article>
+
+          <article class="blog-card" data-category="ai">
+            <div class="blog-thumb" style="background:linear-gradient(135deg,#0369a1,#14532d);">AI Vision · 4 min read</div>
+            <div class="blog-body">
+              <div class="blog-meta">AI DIAGNOSTICS · NOV 2026</div>
+              <h3>Detecting Tomato Early Blight Using a Smartphone Camera</h3>
+              <p>Step-by-step tips for capturing clear leaf photos so AI models can spot fungal infection before it spreads.</p>
+              <div class="blog-extra">
+                Take photos in natural morning light against a plain background. Early detection allows targeted organic neem-oil spraying instead of expensive broad-spectrum chemical sprays.
+              </div>
+              <button class="read-more-btn">Read full guide →</button>
+            </div>
+          </article>
+
+          <article class="blog-card" data-category="water">
+            <div class="blog-thumb" style="background:linear-gradient(135deg,#b45309,#14532d);">Solar Drip · 6 min read</div>
+            <div class="blog-body">
+              <div class="blog-meta">WATER &amp; SOLAR · OCT 2026</div>
+              <h3>Solar-Powered Automated Drip Valves for Smallholder Farms</h3>
+              <p>Why off-grid solar valve controllers are ideal for villages facing irregular daytime electricity supply.</p>
+              <div class="blog-extra">
+                A 20W solar panel paired with a 12V latching solenoid valve can automate a 2-acre drip plot without grid power, ensuring crops get water right at dawn when evaporation is lowest.
+              </div>
+              <button class="read-more-btn">Read full guide →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color:#ffffff;">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22c4-4 8-7.5 8-13a8 8 0 1 0-16 0c0 5.5 4 9 8 13z" />
+              </svg>
+            </div>
+            <span>Mane Agro Soldier Foundation</span>
+          </a>
+          <p>Empowering small and marginal farmers with affordable AI, IoT soil intelligence, and sustainable irrigation.</p>
+          <div class="social-row">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Programs &amp; Tech</a></li>
+            <li><a href="blog.html">Blog &amp; Resources</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Our Initiatives</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#iot-sensors">IoT Soil Sensors</a></li>
+            <li><a href="services.html#ai-crop">AI Crop Doctor</a></li>
+            <li><a href="services.html#smart-irrigation">Smart Solar Irrigation</a></li>
+            <li><a href="services.html#training-camps">Village Tech Camps</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-links">
+            <li>Nashik, Maharashtra, India</li>
+            <li>+91 90750 01484</li>
+            <li>maneagrosoldierfoundation@gmail.com</li>
+            <li>Mon – Sat: 9:30 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mane Agro Soldier Foundation. All Rights Reserved.</p>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Site search">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <input type="text" id="siteSearchInput" placeholder="Search programs, AI, IoT, blog, or contact..." />
+        <button class="icon-btn" id="closeSearchBtn" aria-label="Close search">✕</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="chat-widget">
+    <div class="chat-popup" id="chatPopup">
+      <div class="chat-popup-header">
+        <div><strong>Agri-Tech Helpdesk</strong><small>Typically replies in minutes</small></div>
+        <button class="chat-close" id="chatCloseBtn" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-popup-body">
+        <p>Namaste! Need help with IoT farm kits, volunteering, or sponsoring a village?</p>
+        <a href="https://wa.me/919075001484" target="_blank" rel="noopener" class="chat-whatsapp-btn">Chat on WhatsApp →</a>
+      </div>
+    </div>
+    <button class="chat-toggle" id="chatToggleBtn" aria-label="Open live chat">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="js/global.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>

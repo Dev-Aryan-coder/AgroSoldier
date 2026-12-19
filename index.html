@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mane Agro Soldier Foundation | Smart Agriculture NGO (AI &amp; IoT)</title>
+  <meta name="description" content="Empowering small and marginal farmers with affordable AI crop diagnostics, IoT soil sensors, and solar smart irrigation." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Mane Agro Soldier Foundation Home">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22c4-4 8-7.5 8-13a8 8 0 1 0-16 0c0 5.5 4 9 8 13z" />
+            <circle cx="12" cy="9" r="2.5" />
+          </svg>
+        </div>
+        <span>Mane Agro Soldier Foundation<small>AI &amp; IoT Smart Agriculture NGO</small></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Programs</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search website">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+        <a href="contact.html#support" class="btn btn-accent header-cta">Donate / Join Us</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">AI &amp; IoT for Rural India</span>
+          <h1>Empowering Farmers with <span>Smart AI &amp; IoT</span> Technology</h1>
+          <p class="hero-sub">
+            Mane Agro Soldier Foundation brings affordable soil sensors, AI crop disease detection, and solar drip irrigation directly to small farmers—boosting yields and saving water.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-accent">Explore Our Programs</a>
+            <a href="contact.html#support" class="btn btn-outline-light">Sponsor an IoT Kit</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong data-count="1250" data-suffix="+">1,250+</strong>
+              <span>Farmers Trained</span>
+            </div>
+            <div class="stat-item">
+              <strong data-count="340" data-suffix="+">340+</strong>
+              <span>IoT Field Kits Deployed</span>
+            </div>
+            <div class="stat-item">
+              <strong data-count="45" data-suffix="%">45%</strong>
+              <span>Average Water Saved</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Attractive Visual: Live Field Telemetry Card -->
+        <div class="hero-visual">
+          <div class="telemetry-header">
+            <span class="live-dot">Live Demo Node · Nashik Plot #04</span>
+            <span>Solar Powered</span>
+          </div>
+          <svg viewBox="0 0 400 165" width="100%" aria-label="Smart farm IoT illustration">
+            <defs>
+              <linearGradient id="fieldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#16a34a" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="165" rx="12" fill="url(#fieldGrad)" />
+            <path d="M0 120 Q100 90 200 115 T400 105 L400 165 L0 165 Z" fill="#15803d" opacity="0.6" />
+            <path d="M0 138 Q120 112 240 132 T400 128 L400 165 L0 165 Z" fill="#14532d" />
+            <circle cx="95" cy="82" r="18" fill="#facc15" opacity="0.9" />
+            <rect x="180" y="65" width="42" height="58" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+            <circle cx="201" cy="82" r="6" fill="#4ade80" />
+            <path d="M222 72 Q252 50 280 65" stroke="#38bdf8" stroke-width="2" fill="none" stroke-dasharray="4 4" />
+            <circle cx="292" cy="65" r="12" fill="#0284c7" />
+            <text x="292" y="69" text-anchor="middle" fill="#fff" font-size="10" font-weight="bold">AI</text>
+          </svg>
+          <div class="telemetry-grid">
+            <div class="telemetry-card">
+              <small>Soil Moisture</small>
+              <strong id="telemetryMoisture">43.8%</strong>
+            </div>
+            <div class="telemetry-card">
+              <small>Field Temp</small>
+              <strong id="telemetryTemp">27.2°C</strong>
+            </div>
+            <div class="telemetry-card">
+              <small>Soil pH</small>
+              <strong id="telemetryPh">6.7</strong>
+            </div>
+            <div class="telemetry-card">
+              <small>AI Crop Status</small>
+              <strong style="color:#4ade80;">Healthy</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Programs Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Core Programs</span>
+          <h2>Smart Farming Solutions Built for Rural Farmers</h2>
+          <p>We combine low-cost hardware, local-language AI tools, and hands-on village training to make precision agriculture accessible to everyone.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v6m0 8v6M4.93 4.93l4.24 4.24m5.66 5.66 4.24 4.24M2 12h6m8 0h6" />
+              </svg>
+            </div>
+            <h3>IoT Soil &amp; Weather Sensors</h3>
+            <p>Real-time soil moisture, pH, and micro-climate sensors that send simple SMS/voice alerts to farmers.</p>
+            <a href="services.html#iot-sensors" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>AI Crop Disease Doctor</h3>
+            <p>Snap a leaf photo on any smartphone to detect pests or fungal diseases early with organic treatment steps.</p>
+            <a href="services.html#ai-crop" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3>Smart Solar Irrigation</h3>
+            <p>Automated solar-powered drip valves that water crops only when moisture drops below optimal thresholds.</p>
+            <a href="services.html#smart-irrigation" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              </svg>
+            </div>
+            <h3>Village Tech Training Camps</h3>
+            <p>On-ground workshops teaching farmers and rural youth how to operate, maintain, and benefit from agri-tech.</p>
+            <a href="services.html#training-camps" class="card-link">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose Us</span>
+          <h2>Technology Designed Around Farmers, Not Complexity</h2>
+          <p>High-tech agriculture only works when it is affordable, easy to understand, and built for rural connectivity.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div>
+              <h3>Subsidized &amp; Donor-Backed Kits</h3>
+              <p>Marginal farmers receive IoT sensor nodes at zero or minimal cost through CSR and community sponsorships.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div>
+              <h3>Local Language Voice Alerts</h3>
+              <p>Farmers receive clear Marathi and Hindi voice/SMS recommendations—no technical jargon required.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div>
+              <h3>Solar &amp; Offline-First Design</h3>
+              <p>Sensors run on compact solar panels and store data locally when rural mobile networks drop.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">04</div>
+            <div>
+              <h3>100% Transparent Impact</h3>
+              <p>Every sponsored village plot is tracked with measurable water savings, crop health, and yield improvements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Farmer &amp; Partner Voices</span>
+          <h2>Real Impact Across Rural Communities</h2>
+          <p>Hear from the farmers and agricultural volunteers using our AI and IoT tools every day.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Earlier I watered my onion field by guesswork. With the IoT moisture sensor, I saved 40% water and reduced electricity bills significantly."</p>
+            <div class="author-row">
+              <div class="author-avatar">RS</div>
+              <div>
+                <strong>Ramesh Shinde</strong>
+                <span>Onion Farmer, Nashik</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"The AI leaf scan caught early blight in our tomato crop three days before it spread. The local-language guidance saved our entire harvest."</p>
+            <div class="author-row">
+              <div class="author-avatar">SP</div>
+              <div>
+                <strong>Sunita Patil</strong>
+                <span>Vegetable Grower, Satara</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Sponsoring 10 IoT kits through Mane Agro Soldier Foundation was seamless, and we received quarterly field reports showing real water savings."</p>
+            <div class="author-row">
+              <div class="author-avatar">VK</div>
+              <div>
+                <strong>Vikram Kulkarni</strong>
+                <span>CSR Partner &amp; Volunteer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners / Social Proof -->
+    <section class="partners-strip">
+      <div class="container">
+        <h3>Supported By Community &amp; Agri-Tech Partners</h3>
+        <div class="partners-logos">
+          <div class="partner-badge">Kisan Seva Kendra</div>
+          <div class="partner-badge">GreenGrid Solar</div>
+          <div class="partner-badge">AgriVision AI Lab</div>
+          <div class="partner-badge">Rural Youth Network</div>
+          <div class="partner-badge">Krishi Vigyan Hub</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color:#ffffff;">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22c4-4 8-7.5 8-13a8 8 0 1 0-16 0c0 5.5 4 9 8 13z" />
+              </svg>
+            </div>
+            <span>Mane Agro Soldier Foundation</span>
+          </a>
+          <p>Empowering small and marginal farmers with affordable AI, IoT soil intelligence, and sustainable irrigation.</p>
+          <div class="social-row">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Programs &amp; Tech</a></li>
+            <li><a href="blog.html">Blog &amp; Resources</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Our Initiatives</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#iot-sensors">IoT Soil Sensors</a></li>
+            <li><a href="services.html#ai-crop">AI Crop Doctor</a></li>
+            <li><a href="services.html#smart-irrigation">Smart Solar Irrigation</a></li>
+            <li><a href="services.html#training-camps">Village Tech Camps</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-links">
+            <li>Nashik, Maharashtra, India</li>
+            <li>+91 90750 01484</li>
+            <li>maneagrosoldierfoundation@gmail.com</li>
+            <li>Mon – Sat: 9:30 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Mane Agro Soldier Foundation. All Rights Reserved.</p>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Site search">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <input type="text" id="siteSearchInput" placeholder="Search programs, AI, IoT, blog, or contact..." />
+        <button class="icon-btn" id="closeSearchBtn" aria-label="Close search">✕</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp / Live Chat Widget -->
+  <div class="chat-widget">
+    <div class="chat-popup" id="chatPopup">
+      <div class="chat-popup-header">
+        <div>
+          <strong>Agri-Tech Helpdesk</strong>
+          <small>Typically replies in minutes</small>
+        </div>
+        <button class="chat-close" id="chatCloseBtn" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-popup-body">
+        <p>Namaste! Need help with IoT farm kits, volunteering, or sponsoring a village?</p>
+        <a href="https://wa.me/919075001484?text=Hello%20Mane%20Agro%20Soldier%20Foundation%2C%20I%20would%20like%20to%20know%20more%20about%20your%20AI%20%26%20IoT%20farming%20programs." target="_blank" rel="noopener" class="chat-whatsapp-btn">
+          Chat on WhatsApp →
+        </a>
+      </div>
+    </div>
+    <button class="chat-toggle" id="chatToggleBtn" aria-label="Open live chat">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

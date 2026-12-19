@@ -1,0 +1,28 @@
+/* ==========================================================================
+   Terms & Conditions Page Styles (css/terms.css)
+   ========================================================================== */
+
+.terms-card {
+  max-width: 860px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-sm);
+}
+
+.terms-card h2 {
+  font-size: 1.3rem;
+  color: var(--primary);
+  margin: 24px 0 8px;
+}
+
+.terms-card h2:first-child {
+  margin-top: 0;
+}
+
+.terms-card p {
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
