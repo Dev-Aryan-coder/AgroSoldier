@@ -131,10 +131,23 @@
   color: var(--text-muted);
 }
 
+.story-grid > *,
+.mv-grid > *,
+.team-grid > * {
+  min-width: 0;
+}
+
 @media (max-width: 900px) {
   .story-grid,
   .mv-grid,
   .team-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .mv-card,
+  .team-card {
+    padding: 22px;
   }
 }

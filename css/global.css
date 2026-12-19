@@ -35,7 +35,8 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 17.5px;
+  font-size: clamp(15px, 0.25vw + 14.5px, 17.5px);
+  overflow-x: hidden;
 }
 
 body {
@@ -46,6 +47,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: hidden;
 }
 
 main {
@@ -589,15 +591,34 @@ select {
 }
 
 /* ==========================================================================
-   Responsive Breakpoints
+   Responsive Breakpoints (All Phones, Foldables, Tablets, Displays, Desktop)
    ========================================================================== */
-@media (max-width: 960px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
+.footer-links li,
+.info-item span {
+  overflow-wrap: anywhere;
+}
+
+.chat-popup {
+  max-width: calc(100vw - 24px);
+}
+
+@media (max-width: 1100px) {
+  .nav-links {
+    gap: 18px;
+  }
+
+  .header-cta {
+    padding: 10px 16px;
+    font-size: 0.88rem;
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
   .nav-links {
     position: fixed;
     top: 76px;
@@ -606,11 +627,14 @@ select {
     background: var(--surface);
     flex-direction: column;
     align-items: flex-start;
-    padding: 20px;
+    padding: 20px clamp(16px, 4vw, 32px);
     gap: 14px;
     border-bottom: 1px solid var(--border);
     box-shadow: var(--shadow-md);
     display: none;
+    z-index: 999;
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
   }
 
   .nav-links.open {
@@ -624,8 +648,115 @@ select {
   .header-cta {
     display: none;
   }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 54px 0;
+  }
+
+  .section-header {
+    margin-bottom: 34px;
+  }
+
+  .page-banner {
+    padding: 52px 0;
+  }
 
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-legal {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 520px) {
+  .header-inner {
+    height: 66px;
+    gap: 8px;
+  }
+
+  .nav-links {
+    top: 66px;
+    max-height: calc(100vh - 66px);
+  }
+
+  .brand-logo {
+    gap: 8px;
+    font-size: 0.94rem;
+    min-width: 0;
+  }
+
+  .brand-logo .logo-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+  }
+
+  .brand-logo span small {
+    font-size: 0.62rem;
+    letter-spacing: 0.02em;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .page-banner {
+    padding: 42px 0;
+  }
+
+  .btn {
+    padding: 11px 18px;
+    font-size: 0.92rem;
+  }
+
+  .chat-widget {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .chat-toggle {
+    width: 52px;
+    height: 52px;
+  }
+
+  .chat-popup {
+    width: calc(100vw - 28px);
+    right: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .brand-logo {
+    font-size: 0.85rem;
+  }
+
+  .brand-logo span small {
+    font-size: 0.56rem;
+  }
+
+  .brand-logo .logo-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .icon-btn {
+    width: 36px;
+    height: 36px;
   }
 }
