@@ -250,20 +250,27 @@ function initRaindropShader() {
   img.onload = () => {
     texW = img.naturalWidth || 1600;
     texH = img.naturalHeight || 1000;
-    gl.bindTexture(gl.TEXTURE_2D, texture);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
-    gl.uniform1i(texLoc, 0);
-    ready = true;
-    if (fallbackImg) fallbackImg.classList.add("shader-ready");
-    renderFrame(performance.now());
+    try {
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+      gl.uniform1i(texLoc, 0);
+      ready = true;
+      if (fallbackImg) fallbackImg.classList.add("shader-ready");
+      renderFrame(performance.now());
+    } catch (err) {
+      // On file:// protocol, WebGL blocks local images; fallback blurred <img> stays visible
+      console.warn("WebGL local texture unavailable, using CSS fallback:", err);
+    }
   };
   img.onerror = () => {
     if (!img.dataset.retried) {
       img.dataset.retried = "1";
-      img.src = "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1600&q=80";
+      img.src = "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80";
     }
   };
-  img.src = "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80";
+  img.src = location.protocol === "file:"
+    ? "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80"
+    : "images/hero-farm.jpg";
 
   function resize() {
     const rect = canvas.parentElement.getBoundingClientRect();

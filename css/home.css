@@ -255,6 +255,51 @@
   text-decoration: underline;
 }
 
+/* Field Gallery Strip */
+.field-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.gallery-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card figcaption {
+  padding: 16px 18px;
+}
+
+.gallery-card figcaption strong {
+  display: block;
+  color: var(--primary);
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.gallery-card figcaption span {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
 /* Why Choose Us */
 .why-section {
   background: #ffffff;
@@ -395,7 +440,8 @@
 @media (max-width: 900px) {
   .hero-grid,
   .testimonials-grid,
-  .why-grid {
+  .why-grid,
+  .field-gallery {
     grid-template-columns: 1fr;
   }
 }
