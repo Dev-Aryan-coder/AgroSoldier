@@ -260,10 +260,10 @@ function initRaindropShader() {
   img.onerror = () => {
     if (!img.dataset.retried) {
       img.dataset.retried = "1";
-      img.src = "https://assets.aceternity.com/components/window-still.webp";
+      img.src = "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1600&q=80";
     }
   };
-  img.src = "https://assets.aceternity.com/components/window.webp";
+  img.src = "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80";
 
   function resize() {
     const rect = canvas.parentElement.getBoundingClientRect();
