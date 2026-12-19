@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Mane Agro Soldier Foundation Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3D24" />
+      <stop offset="100%" stop-color="#1E6B3A" />
+    </linearGradient>
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="leafLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <linearGradient id="leafRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BBF7D0" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Badge -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)" />
+
+  <!-- Soldier Shield Outline -->
+  <path
+    d="M64 16 L100 30 V60 C100 84 84 103 64 112 C44 103 28 84 28 60 V30 Z"
+    fill="#092E1B"
+    stroke="url(#shieldBorder)"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Subtle Signal Arcs (IoT / Smart Agri Connectivity) -->
+  <path
+    d="M49 38 A20 20 0 0 1 79 38"
+    fill="none"
+    stroke="#FCD34D"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+  <path
+    d="M43 32 A28 28 0 0 1 85 32"
+    fill="none"
+    stroke="#86EFAC"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+
+  <!-- Golden Rising Sun -->
+  <circle cx="64" cy="54" r="13" fill="url(#sunGrad)" />
+
+  <!-- Furrowed Soil / Horizon Waves -->
+  <path
+    d="M35 80 C45 73 56 71 64 76 C72 71 83 73 93 80 C87 93 76 102 64 107 C52 102 41 93 35 80 Z"
+    fill="#14532D"
+  />
+  <path
+    d="M39 84 C49 78 58 78 64 82 C70 78 79 78 89 84"
+    fill="none"
+    stroke="#F59E0B"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.75"
+  />
+
+  <!-- Central Sprouting Leaves -->
+  <path
+    d="M64 86 C64 71 54 61 41 60 C42 74 51 84 64 86 Z"
+    fill="url(#leafLeft)"
+  />
+  <path
+    d="M64 86 C64 71 74 61 87 60 C86 74 77 84 64 86 Z"
+    fill="url(#leafRight)"
+  />
+
+  <!-- Central AI/IoT Stem & Node -->
+  <path
+    d="M64 96 V58"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <circle cx="64" cy="54" r="4" fill="#FFFFFF" />
+
+  <!-- Subtle Side Circuit Nodes -->
+  <circle cx="48" cy="69" r="2.2" fill="#FFFFFF" opacity="0.9" />
+  <circle cx="80" cy="69" r="2.2" fill="#FFFFFF" opacity="0.9" />
+</svg>
