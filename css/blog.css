@@ -52,14 +52,31 @@
 }
 
 .blog-thumb {
-  height: 160px;
-  background: linear-gradient(135deg, #14532d, #0284c7);
+  position: relative;
+  height: 185px;
+  background-color: #14532d;
+  background-image: url("../images/iot-soil.jpg");
+  background-size: cover;
+  background-position: center;
   color: #ffffff;
   display: flex;
   align-items: flex-end;
   padding: 16px;
   font-weight: 700;
   font-size: 0.85rem;
+  overflow: hidden;
+}
+
+.blog-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 19, 0.42);
+}
+
+.blog-thumb span {
+  position: relative;
+  z-index: 1;
 }
 
 .blog-body {

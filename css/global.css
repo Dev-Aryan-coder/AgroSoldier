@@ -365,10 +365,27 @@ select {
 
 /* Page Banner (Sub-pages) */
 .page-banner {
-  background: linear-gradient(135deg, #0f3d21 0%, #14532d 55%, #0369a1 100%);
+  position: relative;
+  background-color: #0f3d21;
+  background-image: url("../images/hero-farm.jpg");
+  background-size: cover;
+  background-position: center;
   color: #ffffff;
-  padding: 64px 0;
+  padding: 72px 0;
   text-align: center;
+  overflow: hidden;
+}
+
+.page-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 19, 0.62);
+}
+
+.page-banner .container {
+  position: relative;
+  z-index: 1;
 }
 
 .page-banner h1 {
