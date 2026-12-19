@@ -1,8 +1,10 @@
 /* ==========================================================================
    Contact Us Page JavaScript (js/contact.js)
    - Pre-fills message if redirected from Programs page
-   - Validates form & displays confirmation
+   - Validates form & opens WhatsApp with pre-filled inquiry message
    ========================================================================== */
+
+const WHATSAPP_NUMBER = "919075001484";
 
 document.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
@@ -32,8 +34,31 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    const whatsappText = [
+      "Namaste Mane Agro Soldier Foundation,",
+      "",
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Mobile: ${phone}`,
+      `Message: ${msg}`
+    ].join("\n");
+
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
     statusEl.className = "form-status success";
-    statusEl.textContent = `Thank you, ${name}! Your message has been received. Our team will contact you shortly at ${phone}.`;
+    statusEl.textContent = `Thank you, ${name}! WhatsApp has been opened in a new tab with your message ready — just click Send. `;
+
+    const fallbackLink = document.createElement("a");
+    fallbackLink.href = whatsappUrl;
+    fallbackLink.target = "_blank";
+    fallbackLink.rel = "noopener noreferrer";
+    fallbackLink.textContent = "Click here if it didn't open.";
+    fallbackLink.style.textDecoration = "underline";
+    fallbackLink.style.fontWeight = "600";
+    statusEl.appendChild(fallbackLink);
+
     form.reset();
   });
 });
