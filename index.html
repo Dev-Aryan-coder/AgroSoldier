@@ -52,6 +52,18 @@
   <main>
     <!-- Hero Section -->
     <section class="hero">
+      <!-- Raindrop Shader Glass Background -->
+      <div class="hero-shader-bg" aria-hidden="true">
+        <img
+          src="https://assets.aceternity.com/components/window.webp"
+          onerror="this.onerror=null;this.src='https://assets.aceternity.com/components/window-still.webp';"
+          alt=""
+          class="hero-shader-img"
+        />
+        <div class="hero-shader-overlay"></div>
+        <canvas id="raindropCanvas" class="hero-raindrop-canvas"></canvas>
+      </div>
+
       <div class="container hero-grid">
         <div>
           <span class="hero-badge">AI &amp; IoT for Rural India</span>
