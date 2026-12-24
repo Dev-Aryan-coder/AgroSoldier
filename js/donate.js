@@ -9,6 +9,33 @@
 
 const DONATE_WHATSAPP = "919075001484";
 const OFFICIAL_UPI_ID = "foundationmane@nyes";
+/* Paste your deployed Google Apps Script Web App URL below (see docs/google-sheets-setup.md).
+   Leave empty "" until ready — the receipt & WhatsApp flow still works safely without it. */
+const DONATE_SHEET_WEBHOOK_URL = "";
+
+async function saveDonationToSheet(payload) {
+  if (!DONATE_SHEET_WEBHOOK_URL) {
+    return { sent: false, reason: "not-configured" };
+  }
+
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+  try {
+    await fetch(DONATE_SHEET_WEBHOOK_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload),
+      signal: controller.signal
+    });
+    return { sent: true };
+  } catch (_) {
+    return { sent: false, reason: "network-error" };
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
 
 function numberToIndianWords(num) {
   const n = Math.floor(Number(num));
@@ -102,7 +129,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!form || !statusEl) return;
 
-  form.addEventListener("submit", (e) => {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
     const name = document.getElementById("donorName").value.trim();
@@ -177,10 +204,28 @@ document.addEventListener("DOMContentLoaded", () => {
       receiptCard.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
+    // Non-blocking save to Google Sheet tracker (when DONATE_SHEET_WEBHOOK_URL is set)
+    const sheetResult = await saveDonationToSheet({
+      refId,
+      name,
+      phone,
+      email: email || "",
+      city,
+      amount: amountNum,
+      amountWords,
+      payDate,
+      utr,
+      purpose,
+      upiId: OFFICIAL_UPI_ID
+    });
+
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
     statusEl.className = "form-status success";
-    statusEl.textContent = `Thank you, ${name}! Your acknowledgement receipt (${refId}) is ready below. WhatsApp has also opened with your details ready to send for verification. `;
+    const sheetNote = sheetResult.sent
+      ? " Your entry has also been logged for Foundation verification."
+      : "";
+    statusEl.textContent = `Thank you, ${name}! Your acknowledgement receipt (${refId}) is ready below.${sheetNote} WhatsApp has also opened with your details ready to send for verification. `;
 
     const fallbackLink = document.createElement("a");
     fallbackLink.href = whatsappUrl;
