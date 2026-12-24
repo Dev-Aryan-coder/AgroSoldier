@@ -25,6 +25,7 @@
 - [Programs & Tech](https://www.maneagrosoldierfoundation.in/services): Detailed smart agriculture programs and sponsorship/CSR inquiry options (all pricing and terms discussed directly on WhatsApp).
 - [Blog & Resources](https://www.maneagrosoldierfoundation.in/blog): Practical guides on IoT soil moisture sensors, AI tomato blight detection, and solar drip irrigation.
 - [Join Us](https://www.maneagrosoldierfoundation.in/join): Online enrollment form and downloadable official PDF to join as a Volunteer, Farmer Member, Associate Member, or Donor / CSR Partner.
+- [Donate](https://www.maneagrosoldierfoundation.in/donate): Official Foundation UPI QR code (`foundationmane@nyes`) and printable donation acknowledgement receipt pending verification.
 - [Contact Us](https://www.maneagrosoldierfoundation.in/contact): WhatsApp-connected inquiry form, Hingoli/Basmath address, map, phone, email, and hours.
 - [Privacy Policy](https://www.maneagrosoldierfoundation.in/privacy-policy): Website privacy notice.
 - [Terms & Conditions](https://www.maneagrosoldierfoundation.in/terms): Website terms of use.

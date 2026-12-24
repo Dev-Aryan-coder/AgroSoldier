@@ -349,7 +349,34 @@
     "For Office Use Only": "केवळ कार्यालयीन वापरासाठी",
     "Print This Copy": "ही प्रत प्रिंट करा",
     "House No. 89, Mathargaon, Basmathnagar, Hingoli – 431512, Maharashtra": "घर क्र. ८९, माथारगाव, बसमतनगर, हिंगोली – ४३१५१२, महाराष्ट्र",
-    "+91 90750 01430 / WA: +91 90750 01484": "+91 90750 01430 / WA: +91 90750 01484"
+    "+91 90750 01430 / WA: +91 90750 01484": "+91 90750 01430 / WA: +91 90750 01484",
+    /* Donate Page */
+    "Donate": "देणगी",
+    "Donate Now": "देणगी द्या",
+    "Support Our Farmers": "आमच्या शेतकऱ्यांना मदत करा",
+    "Scan our official Mane AgroSoldier Foundation UPI QR code below, then submit your payment details to get a printable acknowledgement receipt.": "खालील अधिकृत माने अ‍ॅग्रोसोल्जर फाउंडेशन UPI QR कोड स्कॅन करा आणि प्रिंट करण्यायोग्य पावतीसाठी तुमचा पेमेंट तपशील सबमिट करा.",
+    "Step 1 • Pay via UPI": "पायरी १ • UPI द्वारे पेमेंट करा",
+    "Official Foundation QR": "अधिकृत फाउंडेशन QR कोड",
+    "Official UPI ID": "अधिकृत UPI आयडी",
+    "Copy UPI ID": "UPI आयडी कॉपी करा",
+    "Important Tax / Receipt Note:": "महत्त्वाची कर / पावती सूचना:",
+    "Step 2 • Get Acknowledgement Receipt": "पायरी २ • देणगी पावती मिळवा",
+    "Submit Donation Details": "देणगी तपशील सबमिट करा",
+    "Donor Full Name *": "देणगीदाराचे पूर्ण नाव *",
+    "City / Village & State *": "शहर / गाव व राज्य *",
+    "Donation Amount (₹) *": "देणगी रक्कम (₹) *",
+    "Payment Date *": "पेमेंट तारीख *",
+    "UPI Transaction / UTR Number *": "UPI व्यवहार / UTR क्रमांक *",
+    "Purpose of Donation": "देणगीचा उद्देश",
+    "General Smart Agriculture Fund": "सामान्य स्मार्ट शेती निधी",
+    "Farmer IoT & Solar Irrigation Support": "शेतकरी IoT व सौर सिंचन सहाय्य",
+    "Village Training Camps": "गाव प्रशिक्षण शिबिरे",
+    "Rural Education & Community Welfare": "ग्रामीण शिक्षण व समाज कल्याण",
+    "Generate Receipt & Send on WhatsApp": "पावती तयार करा व WhatsApp वर पाठवा",
+    "Pending Verification": "पडताळणी प्रलंबित",
+    "Donation Acknowledgement Receipt": "देणगी पोचपावती",
+    "Print / Save as PDF": "प्रिंट / PDF म्हणून सेव्ह करा",
+    "Send Details on WhatsApp": "तपशील WhatsApp वर पाठवा"
   };
 
   const PLACEHOLDER_MR = {
