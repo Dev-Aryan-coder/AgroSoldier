@@ -3,11 +3,12 @@
 > A smart agriculture NGO rooted in Mathargaon, Basmath (Basmathnagar), Hingoli district, Maharashtra, India, empowering small and marginal farmers with affordable AI crop diagnostics, IoT soil sensors, solar drip irrigation, and village training camps.
 
 ## Organization Overview
-- **Name:** Mane Agro Soldier Foundation (Section 8 NGO)
-- **Headquarters:** Mathargaon, Basmath (Basmathnagar), Hingoli, Maharashtra, India
+- **Name:** Mane Agro Soldier Foundation (Section 8 Non-Profit Company)
+- **CIN:** U88900MH2025NPL453772
+- **Headquarters:** House No. 89, Mathargaon, Basmathnagar, Hingoli, Maharashtra – 431512, India
 - **Vision:** Rooted in Hingoli, Maharashtra, reaching the world.
 - **Leadership:** Laxman Shankarrao Mane (Founder & Director), Rajeshri Laxman Mane (Director)
-- **Phone / WhatsApp:** +91 90750 01484
+- **Phone:** +91 90750 01430 | **WhatsApp:** +91 90750 01484
 - **Email:** maneagrosoldierfoundation@gmail.com
 - **Website:** https://www.maneagrosoldierfoundation.in/
 - **Hours:** Monday–Saturday, 9:30 AM – 6:00 PM IST (Sunday: Field Training Camps)
@@ -23,6 +24,7 @@
 - [About Us](https://www.maneagrosoldierfoundation.in/about): Foundation story, mission, vision, focus areas, and leadership team.
 - [Programs & Tech](https://www.maneagrosoldierfoundation.in/services): Detailed smart agriculture programs and sponsorship/CSR inquiry options (all pricing and terms discussed directly on WhatsApp).
 - [Blog & Resources](https://www.maneagrosoldierfoundation.in/blog): Practical guides on IoT soil moisture sensors, AI tomato blight detection, and solar drip irrigation.
+- [Join Us](https://www.maneagrosoldierfoundation.in/join): Online enrollment form and downloadable official PDF to join as a Volunteer, Farmer Member, Associate Member, or Donor / CSR Partner.
 - [Contact Us](https://www.maneagrosoldierfoundation.in/contact): WhatsApp-connected inquiry form, Hingoli/Basmath address, map, phone, email, and hours.
 - [Privacy Policy](https://www.maneagrosoldierfoundation.in/privacy-policy): Website privacy notice.
 - [Terms & Conditions](https://www.maneagrosoldierfoundation.in/terms): Website terms of use.

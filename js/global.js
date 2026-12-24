@@ -43,6 +43,7 @@ function initSearchModal() {
     { title: "Programs & Services — Smart Solar Irrigation", desc: "Automated drip irrigation saving up to 45% water", url: "services.html#smart-irrigation" },
     { title: "Programs & Services — Farmer Tech Camps", desc: "Village workshops for farmers and rural youth", url: "services.html#training-camps" },
     { title: "Blog & Resources", desc: "Guides on smart irrigation, AI pest detection & IoT farming", url: "blog.html" },
+    { title: "Join Us — Volunteer, Farmer Member, Donor", desc: "Enroll online or download the official PDF enrollment form", url: "join.html" },
     { title: "Contact Us / Donate / Volunteer", desc: "Reach our team, view office map, or sponsor an IoT kit", url: "contact.html" },
     { title: "Privacy Policy", desc: "How we protect donor and farmer data", url: "privacy-policy.html" },
     { title: "Terms & Conditions", desc: "Website usage and foundation guidelines", url: "terms.html" }
